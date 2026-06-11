@@ -1,0 +1,197 @@
+/* Mengimpor font modern dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Membungkus seluruh form dan hasil */
+.container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 480px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    overflow: hidden;
+}
+
+/* Styling Logo */
+.container img {
+    display: block;
+    margin: 0 auto 15px;
+    max-width: 80px;
+    border-radius: 20%;
+    object-fit: cover;
+}
+
+/* Header */
+h1.header {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+}
+
+/* Animasi untuk judul kedip */
+.judul-kedip {
+    animation: blinker 2s linear infinite;
+}
+
+@keyframes blinker {
+    50% { opacity: 0.5; }
+}
+
+/* Styling Form */
+.form-section {
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.form-group input, 
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus, 
+.form-group select:focus {
+    border-color: #00aa13; /* Warna hijau khas ojol */
+    outline: none;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(0, 170, 19, 0.15);
+}
+
+/* Tombol Submit */
+button[type="submit"] {
+    width: 100%;
+    background-color: #00aa13;
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px 12px rgba(0, 170, 19, 0.2);
+}
+
+button[type="submit"]:hover {
+    background-color: #008f10;
+}
+
+button[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+/* Styling Hasil Perhitungan (Result Section) */
+.result-section {
+    margin-top: 30px;
+    animation: slideUp 0.5s ease forwards;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.result-box {
+    background-color: #fafbfc;
+    border: 1px solid #eaebec;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.result-box h3 {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.result-row .label {
+    color: #666;
+    font-weight: 500;
+}
+
+.result-row .value {
+    font-weight: 600;
+    color: #222;
+    text-align: right;
+}
+
+/* Garis Pemisah */
+.divider {
+    height: 1px;
+    background-color: #eaebec;
+    margin: 16px 0;
+}
+
+/* Total Bayar */
+.total-section {
+    background: linear-gradient(135deg, #00aa13 0%, #008f10 100%);
+    color: white;
+    padding: 16px;
+    border-radius: 8px;
+    margin-top: 15px;
+    box-shadow: 0 4px 10px rgba(0, 170, 19, 0.2);
+}
+
+.total-row {
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+/* Teks Poin & Transaksi */
+.result-box p {
+    color: #888;
+    font-size: 12px;
+    font-weight: 500;
+}
